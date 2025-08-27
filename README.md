@@ -70,23 +70,3 @@ OPENAI_API_KEY=your_openai_api_key_here  # Optional
 STRIPE_SECRET_KEY=your_stripe_secret_key_here  # Optional
 ```
 
-### Default Admin User
-
-To create an admin user, register normally and then update the user role in MongoDB:
-
-```javascript
-// In MongoDB shell or compass
-db.users.updateOne(
-  { email: "admin@example.com" },
-  { $set: { role: "admin" } }
-)
-```
-
-## Project Structure
-
-```
-├── client/          # React frontend
-├── server/          # Node.js backend
-├── shared/          # Shared types and utilities
-└── docs/           # Documentation
-```
